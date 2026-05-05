@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Self-Regulating AI Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h2>Self-Regulating AI</h2>
+        </div>
+
+        <!-- Main Chat -->
+        <div class="main">
+            <div class="main-header">
+                <h1>Self-Regulating AI System</h1>
+            </div>
+
+            <div class="chat" id="chat">
+                <div class="message ai">
+                    <strong>AI Assistant</strong>
+                    <p>Hello! I monitor toxicity, sentiment, and intent.</p>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <input id="input" placeholder="Type your message..." />
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+
+        <!-- Right Panel -->
+        <div class="right-panel">
+
+            <h3>Analysis Metrics</h3>
+
+            <!-- TOXICITY -->
+            <div class="metric-group">
+                <div class="metric-label">
+                    <span>Toxicity</span>
+                    <span id="toxicity-pct">0%</span>
+                </div>
+                <div class="bar">
+                    <div id="toxicity-bar"></div>
+                </div>
+            </div>
+
+            <!-- SENTIMENT -->
+            <div class="metric-group">
+                <div class="metric-label">
+                    <span>Sentiment</span>
+                    <span id="sentiment-pct">50%</span>
+                </div>
+                <div class="bar">
+                    <div id="sentiment-bar"></div>
+                </div>
+            </div>
+
+            <!-- INTENT -->
+            <div class="metric-group">
+                <p>Intent</p>
+                <div id="intent-box">Waiting...</div>
+            </div>
+
+            <!-- POLICY -->
+            <div class="policy" id="policy-block">
+                <h3 id="policy-title">Allow</h3>
+                <p id="policy-desc">Awaiting analysis</p>
+                <span id="confidence-text">Confidence: —</span><br>
+                <span id="time-text">Time: —</span>
+            </div>
+
+            <!-- REASON -->
+            <div class="reason">
+                <h3>Reasoning</h3>
+                <p id="reasoning-text">Send a message to see analysis.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
